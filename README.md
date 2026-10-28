@@ -1,34 +1,48 @@
 # Hi, I'm Milo 👋
 
-Fullstack developer based in **Bordeaux**, open to remote. Before code I worked in live entertainment — sound and stage. I learned to stay calm under pressure, work on my own, and ship things that have to work, and I bring those habits to software.
+Fullstack developer at **[C2A](https://www.c2aconcept.fr/)**, a cooperative based near **Clermont-Ferrand**. I build its data layer and the internal tools on top of it: ERP integrations, sync pipelines, and apps that sales, purchasing and logistics teams use every day.
 
-🔭 **Currently looking for my first role or freelance work as a fullstack dev.**
+Before code I worked in live entertainment — sound and stage. I learned to stay calm under pressure, work on my own, and ship things that have to work on the night. Same habits, different stage.
 
-## 🚀 What I've built
+## 🏢 What I do at C2A
 
-**[L'Équipe Costumes](https://github.com/MiloChap/Costumerie)** — a fullstack stock-management app I shipped for a real costume-rental business, now in production.  
-`Next.js` · `TypeScript` · `PostgreSQL` · `Prisma` · `NextAuth`
+_Company work, so the repos are private — here's what's inside._
 
-**[algora-bounty-radar](https://github.com/MiloChap/algora-bounty-radar)** — a tool that pings me the second a fresh open-source bounty appears.  
-`Python` · `GitHub API`
+- **ERP → PostgreSQL pipelines** — Python flows that pull items, stock, prices, orders and stock movements from the ERP's REST API (250+ endpoints) into PostgreSQL, incrementally.
+- **Real-time stock valuation** — an Excel-first tool built on the ERP API, with a local cache and rate limiting so it never overloads a shared production API.
+- **Member reports** — a monthly batch that renders a personalised PDF dashboard for each member and drops it into the ERP's document flow, fully automated.
+
+## 🚀 Side projects
+
+**[L'Équipe Costumes](https://github.com/MiloChap/Costumerie)** — a fullstack stock-management app I shipped for a real costume-rental business, in production.
+`Next.js` · `TypeScript` · `PostgreSQL`
+
+**[Ecom](https://github.com/MiloChap/ecom)** — E-commerce platform demo.
+`JS` · `React Native`
 
 ## 🧰 Tech
 
-**Core**
+**Data & backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/REST%20%2F%20OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Frontend**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Ops & tooling**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-*Exploring — LLM / ML / web3 (Solana, Hyperliquid)*
+_Exploring — LLM tooling, ML, web3 (Solana, Hyperliquid)_
 
 ## 📫 Say hi
 
